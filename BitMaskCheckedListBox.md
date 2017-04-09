@@ -1,4 +1,5 @@
 BitMaskCheckedListBox
 
 ***
-![](https://raw.githubusercontent.com/CanadianBeaver/DataViewExtenders/master/Media/wiki_img_01.png)
+
+[[https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/wiki_img_01.png|alt=BitMaskCheckedListBox]]
