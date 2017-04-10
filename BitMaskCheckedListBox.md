@@ -6,9 +6,9 @@ Displays a ListBox which is bound to to a [BitMask](https://en.wikipedia.org/wik
 
 The BitMaskCheckedListBox implements two properties that can be bounded to int or long types:
 
-> int Value - bitmask with 32 bit capabilities. Can be used for lists with 32 items.
+> int Value - bitmask with 32 bit capabilities. Can be used for lists with up to 32 items.
 >
-> long LongValue - bitmask with 64 bit capabilities. Can be used for lists with 64 items.
+> long LongValue - bitmask with 64 bit capabilities. Can be used for lists with up to 64 items.
 
 Also, BitMaskCheckedListBox implements two methods for getting and setting items. These methods can be used for lists with more than 64 items.
 
