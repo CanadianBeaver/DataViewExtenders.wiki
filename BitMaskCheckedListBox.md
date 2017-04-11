@@ -1,16 +1,16 @@
 # BitMaskCheckedListBox
 
-Displays a ListBox which is bound to to a [BitMask](https://en.wikipedia.org/wiki/Mask_%28computing%29) and in which a check box is displayed to the left of each item.
+Displays a ListBox which is bound to a [BitMask](https://en.wikipedia.org/wiki/Mask_%28computing%29) and in which a check box is displayed to the left of each item.
 
 ![BitMaskCheckedListBox](https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/wiki_img_01.png)
 
-The BitMaskCheckedListBox implements two properties that can be bounded to int or long types:
+The BitMaskCheckedListBox implements two properties that can be bound to int or long types:
 
 > int Value - bitmask with 32 bit capabilities. Can be used for lists with up to 32 items.
 >
 > long LongValue - bitmask with 64 bit capabilities. Can be used for lists with up to 64 items.
 
-Also, BitMaskCheckedListBox implements two methods for getting and setting items. These methods can be used for lists with more than 64 items.
+Also, BitMaskCheckedListBox implements two methods for getting and setting items. These methods can be used with lists of more than 64 items.
 
 > bool[] GetValues() - return an array of item's states (checked/unchecked), that represents each item from BitMaskCheckedListBox
 >
