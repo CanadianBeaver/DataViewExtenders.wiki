@@ -4,8 +4,7 @@ SelectItemForm is a dialogue form with automatically creation ability for select
 
 ## Using the SelectItemForm
 
-    var result = new TypedDataTable()
-    result.LoadData();
+    // result = Created typed DataTable with data
     using (var form = SelectItemForm.CreateFormWithoutColumns(result, "History"))
     {
         form.viewGrid.AddTextColumn(result.NumberColumn.ColumnName, "Number");
