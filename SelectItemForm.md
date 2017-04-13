@@ -4,9 +4,10 @@ SelectItemForm is a dialogue form with automatically creation ability for select
 
 The main static method for selecting an item from IEnumerable: 
 
-    public static T GetSelectedRow<T>(string Text, string HeaderText, 
-                                      IEnumerable<T> DataSource, T SelectedRow, 
-                                      params SelectItemForm.ColumnDefinition[] Columns)
+    public static T GetSelectedRow<T>(
+                        string Text, string HeaderText, 
+                        IEnumerable<T> DataSource, T SelectedRow, 
+                        params SelectItemForm.ColumnDefinition[] Columns)
 
 The main static method for selecting typed DataRow from DataTable: 
 
