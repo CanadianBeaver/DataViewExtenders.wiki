@@ -11,19 +11,22 @@ The main static method for selecting an item from IEnumerable:
 
 The main static method for selecting typed DataRow from DataTable: 
 
-    public static T GetSelectedRow<T>(DataTable DataSource, T SelectedRow, 
-                                      params SelectItemForm.ColumnDefinition[] Columns) where T : DataRow
+    public static T GetSelectedRow<T>(
+                        DataTable DataSource, T SelectedRow, 
+                        params SelectItemForm.ColumnDefinition[] Columns) where T : DataRow
 
 The main static method for selecting untyped DataRow from DataTable: 
 
-    public static DataRow GetSelectedRow(object DataSource, string ValueMember = null, 
-                                         string DisplayMember = null, object SelectedValue = null, 
-                                         bool AutoGenerateColumns = false)
+    public static DataRow GetSelectedRow(
+                              object DataSource, string ValueMember = null, 
+                              string DisplayMember = null, object SelectedValue = null, 
+                              bool AutoGenerateColumns = false)
 
 The main static method for showing data from untyped DataSource: 
 
-    public static DialogResult ShowData(object DataSource, string Text, string HeaderText, 
-                                        params SelectItemForm.ColumnDefinition[] Columns)
+    public static DialogResult ShowData(
+                                   object DataSource, string Text, string HeaderText, 
+                                   params SelectItemForm.ColumnDefinition[] Columns)
 
 In additional, SelectItemForm provides methods for setting text on Header and Footer:
 
