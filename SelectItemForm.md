@@ -13,7 +13,8 @@ The main static method for selecting typed DataRow from DataTable:
 
     public static T GetSelectedRow<T>(
                         DataTable DataSource, T SelectedRow, 
-                        params SelectItemForm.ColumnDefinition[] Columns) where T : DataRow
+                        params SelectItemForm.ColumnDefinition[] Columns) 
+                    where T : DataRow
 
 The main static method for selecting untyped DataRow from DataTable: 
 
