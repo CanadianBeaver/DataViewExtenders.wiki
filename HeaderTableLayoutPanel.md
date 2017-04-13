@@ -2,7 +2,7 @@
 
 TableLayoutPanel with highlighted header called _HeaderTableLayoutPanel_ is simple, useful, and cute. This control may show the header in a number of different ways:
 
-![HeaderTableLayoutPanel](https://github.com/CanadianBeaver/HeaderTableLayoutPanel/blob/master/Media/img_01.png)
+![HeaderTableLayoutPanel](https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/wiki_img_02.png)
 
 The _HeaderTableLayoutPanel_ implements just three properties:
 - _CaptionText_ - string property that contains a text for showing. If this property is _string.Empty_ or _null_ then the header will not be shown
