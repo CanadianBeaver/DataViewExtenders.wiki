@@ -2,6 +2,33 @@ SelectItemForm is a dialogue form with automatically creation ability for select
 
 ![SelectItemForm](https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/wiki_img_03.png)
 
+## Using the SelectItemForm
+
+    using (var form = SelectItemForm.CreateFormWithoutColumns(result, "History"))
+    {
+        form.viewGrid.AddTextColumn(result.StatusColumn.ColumnName, "Number");
+        var statusColumn = form.viewGrid.AddTextColumn(result.StatusColumn.ColumnName, "Status");
+        form.viewGrid.AddTextColumn(result.StatusTextColumn.ColumnName, "Text");
+        form.viewGrid.AddTextColumn(result.EditedTimeColumn.ColumnName, "Date").SetDateTimeWithSecondsStyle();
+        form.viewGrid.CellFormatting += delegate(object sender, DataGridViewCellFormattingEventArgs e)
+        {
+          if (e.ColumnIndex == statusColumn.Index)
+          {
+              e.Value = GetStatusString();
+          }
+        };
+        form.ShowDialog(); 
+    }
+
+
+In additional, SelectItemForm provides methods for setting text on Header and Footer:
+
+    public void SetHeaderText(string Text)
+
+    public void SetFooterText(string Text)
+
+## The static methods
+
 The main static method for selecting an item from IEnumerable: 
 
     public static T GetSelectedRow<T>(
@@ -9,14 +36,14 @@ The main static method for selecting an item from IEnumerable:
                         IEnumerable<T> DataSource, T SelectedRow, 
                         params SelectItemForm.ColumnDefinition[] Columns)
 
-The main static method for selecting typed DataRow from DataTable: 
+The main static method for selecting DataRow from typed or untyped DataTable: 
 
     public static T GetSelectedRow<T>(
                         DataTable DataSource, T SelectedRow, 
                         params SelectItemForm.ColumnDefinition[] Columns) 
                     where T : DataRow
 
-The main static method for selecting untyped DataRow from DataTable: 
+The main static method for selecting untyped DataRow from any DataSource: 
 
     public static DataRow GetSelectedRow(
                               object DataSource, 
@@ -25,7 +52,7 @@ The main static method for selecting untyped DataRow from DataTable:
                               object SelectedValue = null, 
                               bool AutoGenerateColumns = false)
 
-The main static method for showing data from untyped DataSource: 
+The main static method for showing data from any DataSource: 
 
     public static DialogResult
                       ShowData(
@@ -33,8 +60,3 @@ The main static method for showing data from untyped DataSource:
                           string Text, string HeaderText, 
                           params SelectItemForm.ColumnDefinition[] Columns)
 
-In additional, SelectItemForm provides methods for setting text on Header and Footer:
-
-    public void SetHeaderText(string Text)
-
-    public void SetFooterText(string Text)
