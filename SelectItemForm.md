@@ -10,18 +10,17 @@ SelectItemForm is a dialogue form with automatically creation ability for select
     {
         form.viewGrid.AddTextColumn(result.StatusColumn.ColumnName, "Number");
         var statusColumn = form.viewGrid.AddTextColumn(result.StatusColumn.ColumnName, "Status");
-        form.viewGrid.AddTextColumn(result.StatusTextColumn.ColumnName, "Text");
-        form.viewGrid.AddTextColumn(result.EditedTimeColumn.ColumnName, "Date").SetDateTimeWithSecondsStyle();
         form.viewGrid.CellFormatting += delegate(object sender, DataGridViewCellFormattingEventArgs e)
         {
+          DataRowView drv = form.viewGrid.Rows[e.RowIndex].DataBoundItem as DataRowView;
+          var number = drv[result.StatusColumn.ColumnName];
           if (e.ColumnIndex == statusColumn.Index)
           {
-              e.Value = GetStatusString();
+              e.Value = GetStatusString(number);
           }
         };
         form.ShowDialog(); 
     }
-
 
 In additional, SelectItemForm provides methods for setting text on Header and Footer:
 
