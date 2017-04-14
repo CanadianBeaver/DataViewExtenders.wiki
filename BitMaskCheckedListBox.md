@@ -2,7 +2,9 @@ BitMaskCheckedListBox displays a ListBox which is bound to a [BitMask](https://e
 
 ![BitMaskCheckedListBox](https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/wiki_img_01.png)
 
-The BitMaskCheckedListBox implements two properties that can be bound to int or long types.
+The BitMaskCheckedListBox implements two properties that can be bound to int or long types. Also, BitMaskCheckedListBox implements two methods for getting and setting items. These methods can be used with lists of more than 64 items. 
+
+## Properties
 
     [DefaultValue(0)]
     [Bindable(true), Browsable(true)]
@@ -16,7 +18,7 @@ This is a bitmask with 32 bit capabilities. Can be used for lists with up to 32 
 
 This is a bitmask with 64 bit capabilities. Can be used for lists with up to 64 items.
 
-Also, BitMaskCheckedListBox implements two methods for getting and setting items. These methods can be used with lists of more than 64 items.
+## Methods
 
     public bool[] GetValues()
 
