@@ -32,9 +32,12 @@ SelectItemForm is a dialogue form which is using for select an item from lists s
     items.Rows.Add(4, "BIN");
     using (var form = SelectItemForm.CreateFormWithoutColumns(items, "Groups"))
     {
-      form.dataGrid.AddTextColumn(items.Columns[0].ColumnName, "ID").SetNumberStyle();
-      form.dataGrid.AddTextColumn(items.Columns[1].ColumnName, "Group");
-      form.dataGrid.AddTextColumn(items.Columns[2].ColumnName, "Remarks").SetAutoSizeFillStyle(50);
+      form.dataGrid.AddTextColumn(
+            items.Columns[0].ColumnName, "ID").SetNumberStyle();
+      form.dataGrid.AddTextColumn(
+            items.Columns[1].ColumnName, "Group");
+      form.dataGrid.AddTextColumn(
+            items.Columns[2].ColumnName, "Remarks").SetAutoSizeFillStyle(50);
       form.ShowDialog();
     }
 
