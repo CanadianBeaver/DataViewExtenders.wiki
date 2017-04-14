@@ -1,1 +1,1 @@
-[BitMaskCheckedListBox](../../wiki/BitMaskCheckedListBox)
+[BitMaskCheckedListBox](../wiki/BitMaskCheckedListBox)
