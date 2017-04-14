@@ -46,6 +46,7 @@ There are several static methods for selecting an item from IEnumerable. The mai
 The main static method for selecting DataRow from typed or untyped DataTable: 
 
     public static T GetSelectedRow<T>(
-                        DataTable DataSource, T SelectedRow, 
+                        DataTable DataSource, 
+                        T SelectedRow, 
                         params SelectItemForm.ColumnDefinition[] Columns) 
                     where T : DataRow
