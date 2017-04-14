@@ -2,7 +2,7 @@ SelectItemForm is a dialogue form which is using for select an item from lists s
 
 > This page describes how to show items on the SelectItemForm. For selecting items, please see the [Static methods of SelectItemForm](../wiki/Static-methods-of-SelectItemForm) page.
 
-The big point is on the dataGrid property which is can be configured by [DataGridView extenders](../wiki/DataGridView)
+The big point is on the dataGrid property which can be configured by [DataGridView extenders](../wiki/DataGridView)
 
 ## Simple using SelectItemForm
 
