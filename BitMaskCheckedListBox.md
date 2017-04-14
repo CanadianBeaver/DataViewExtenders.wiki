@@ -6,13 +6,13 @@ The BitMaskCheckedListBox implements two properties that can be bound to int or 
 
 ## Properties
 
-Default _Value_ property is a bitmask with 32 bit capabilities. It can be used for lists with up to 32 items.
+Default _Value_ property is a bitmask with 32 bit capabilities. It can be used for lists with up to 32 items:
 
     [DefaultValue(0)]
     [Bindable(true), Browsable(true)]
     public int Value { get; set; }
 
-The _LongValue_ property is a bitmask with 64 bit capabilities. It can b be used for lists with up to 64 items.
+The _LongValue_ property is a bitmask with 64 bit capabilities. It can b be used for lists with up to 64 items:
 
     [DefaultValue(0)]
     [Bindable(true), Browsable(true)]
