@@ -4,7 +4,7 @@ SelectItemForm is a dialogue form which is using for select an item from lists s
 
 The big point is on the dataGrid property which can be configured by [DataGridView extenders](../wiki/DataGridView)
 
-## Simple using SelectItemForm
+## Using SelectItemForm for showing data
 
     class Person
     {
@@ -21,7 +21,7 @@ The big point is on the dataGrid property which can be configured by [DataGridVi
 
 ![SelectItemForm](https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/wiki_img_05.png)
 
-## Using SelectItemForm with IEnumerable
+### IEnumerable
 
     var items = new Dictionary<int, string>();
     items.Add(1, "First value");
@@ -37,7 +37,7 @@ The big point is on the dataGrid property which can be configured by [DataGridVi
 
 ![SelectItemForm](https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/wiki_img_03.png)
 
-## Using SelectItemForm with DataTable
+### DataTable and DataColumns
 
     var items = new DataTable();
     items.Columns.AddRange(new DataColumn[] {
