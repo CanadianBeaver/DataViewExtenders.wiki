@@ -17,8 +17,7 @@ The big point is on the dataGrid property which can be configured by [DataGridVi
     persons.Add(new Person() { FirtName = "Elvin", LastName = "Kart" });
     persons.Add(new Person() { FirtName = "Peruta", LastName = "Zambi" });
     persons.Add(new Person() { FirtName = "Rokar", LastName = "Bansheer" });
-    var items = new BindingList<Person>(persons);
-    SelectItemForm.ShowData(items, "People");
+    SelectItemForm.ShowData(persons, "People");
 
 ![SelectItemForm](https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/wiki_img_05.png)
 
