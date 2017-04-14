@@ -1,4 +1,4 @@
-SelectItemForm is a dialogue form which is using for select an item from lists such as _IEnumerable_ or _DataTable_. Also, dialogue has ability to search items by criteria.
+SelectItemForm is a dialogue form which is using for select an item from lists such as _IEnumerable_ or _DataTable_. Also, the SelectItemForm has ability to search items by criteria.
 
 ![SelectItemForm](https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/wiki_img_03.png)
 
