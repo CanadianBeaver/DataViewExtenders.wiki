@@ -1,30 +1,32 @@
-These extenders provide a lot of style settings. The main method is:
+These extenders provide a lot of style settings. The main static method is:
 
     SetStyles(int Width, 
               DataGridViewContentAlignment Alignment,
               string Format)
 
-Width - width of the column  
-Alignment - indicating the position of the cell content  
-Format - format string applied to the textual content  
+Width - width of the column,  
+Alignment - indicating the position of the cell content,  
+Format - format string applied to the textual content.  
 
-    SetAutoSizeFillStyle(int MinimumWidth, float FillWeight = 100)
+In addition, there are static methods for configuring different styles:
+
+    SetAutoSizeFillStyle()
 
     SetAutoSizeAllCellsStyle()
 
-    SetNumberStyle(int Width = 80)
+    SetNumberStyle()
 
-    SetDecimalStyle(int Width = 80)
+    SetDecimalStyle()
 
-    SetMoneyStyle(int Width = 80)
+    SetMoneyStyle()
 
-    SetPercentStyle(int Width = 80)
+    SetPercentStyle()
 
-    SetDateStyle(int Width = 110)
+    SetDateStyle()
 
-    SetDateTimeStyle(int Width = 160)
+    SetDateTimeStyle()
 
-    SetDateTimeWithSecondsStyle(int Width = 160)
+    SetDateTimeWithSecondsStyle()
 
 Execution can be combined, because these methods return the initial column:
 
