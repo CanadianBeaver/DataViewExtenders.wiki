@@ -24,7 +24,7 @@ The SelectItemForm can automatically detect properties or columns from DataSourc
 
 ## Configure visualization on DataGridView
 
-The big point of the SelectItemForm is on the dataGrid property which can be configured by [DataGridView extenders](../wiki/DataGridView)
+The big point of the SelectItemForm is on the dataGrid property which can be configured by [DataGridView extenders](../wiki/DataGridView).
 
 ### IEnumerable
 
