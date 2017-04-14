@@ -1,5 +1,3 @@
-## The static methods
-
 The main static method for selecting an item from IEnumerable: 
 
     public static T GetSelectedRow<T>(
