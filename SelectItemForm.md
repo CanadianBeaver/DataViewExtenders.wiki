@@ -4,14 +4,17 @@ SelectItemForm is a dialogue form which is using for select an item from lists s
 
 ## Using the SelectItemForm
 
-    // items = Created typed _DataTable_ or _IEnumerable_ with data
-    using (var form = SelectItemForm.CreateFormWithoutColumns(items, "Title"))
-    {
-        form.dataGrid.AddTextColumn("ColumnName#1", "ColumnHeader#1");
-        form.dataGrid.AddTextColumn("ColumnName#2", "ColumnHeader#2");
-        form.dataGrid.AddTextColumn("ColumnName#3", "ColumnHeader#3");
-        form.ShowDialog(); 
-    }
+        var items = new Dictionary<int, string>();
+        items.Add(1, "First value");
+        items.Add(2, "Second value");
+        items.Add(3, "More values...");
+        using (var form = SelectItemForm.CreateFormWithoutColumns(
+                            items, "My values", "These values are mine"))
+        {
+          form.dataGrid.AddTextColumn("key", "Key").SetNumberStyle();
+          form.dataGrid.AddTextColumn("value", "Value").SetAutoSizeFillStyle(50);
+          form.ShowDialog();
+        }
 
 In additional, SelectItemForm provides methods for setting text on Header and Footer:
 
