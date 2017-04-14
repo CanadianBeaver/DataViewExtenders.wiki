@@ -75,6 +75,5 @@ The big point of the SelectItemForm is on the dataGrid property which can be con
 
 The SelectItemForm provides two methods for showing the text on Header and Footer:
 
-    public void SetHeaderText(string Text) { }
-
-    public void SetFooterText(string Text) { }
+    public void SetHeaderText(string Text)
+    public void SetFooterText(string Text)
