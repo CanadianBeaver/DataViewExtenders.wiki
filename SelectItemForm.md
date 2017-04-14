@@ -30,6 +30,7 @@ SelectItemForm is a dialogue form which is using for select an item from lists s
     items.Rows.Add(2, "RG+Bonus", "Regular group with bonuses");
     items.Rows.Add(3, "RET");
     items.Rows.Add(4, "BIN");
+
     using (var form = SelectItemForm.CreateFormWithoutColumns(items, "Groups"))
     {
       form.dataGrid.AddTextColumn(
