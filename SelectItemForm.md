@@ -46,7 +46,7 @@ SelectItemForm is a dialogue form which is using for select an item from lists s
 
 ## Additional methods
 
-The SelectItemForm provides a few methods for setting text on Header and Footer:
+The SelectItemForm provides two methods for showing the text on Header and Footer:
 
     public void SetHeaderText(string Text)
 
