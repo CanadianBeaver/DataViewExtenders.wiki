@@ -23,7 +23,7 @@ Usage the FlowLayoutPanel:
 
 ## Supported .NET Frameworks
 
-_DataViewExtenders_ uses special things that were introduced in .NET Framework 4.0: 
+_DataViewExtenders_ use special things that were introduced in .NET Framework 4.0: 
 - Extension Methods (introduced in .NET Framework 3.5)
 - String.IsNullOrWhiteSpace method
 - Tuple Class
