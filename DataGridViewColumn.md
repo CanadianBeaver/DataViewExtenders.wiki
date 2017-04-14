@@ -4,9 +4,9 @@ These extenders provide a lot of style settings. The main method is:
               DataGridViewContentAlignment Alignment,
               string Format)
 
-Width - width of the column
-Alignment - indicating the position of the cell content, default value is DataGridViewContentAlignment.MiddleLeft
-Format - format string applied to the textual content, default value is null
+Width - width of the column  
+Alignment - indicating the position of the cell content, default value is DataGridViewContentAlignment.MiddleLeft  
+Format - format string applied to the textual content, default value is null  
 
     SetAutoSizeFillStyle(int MinimumWidth, float FillWeight = 100)
 
