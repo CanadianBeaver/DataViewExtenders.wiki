@@ -27,3 +27,11 @@ This method returns an array of item's states (checked/unchecked), that represen
     public void SetValues(bool[] Values) 
 
 This method sets the item's state (checked/unchecked) for each item from BitMaskCheckedListBox
+
+## Events
+
+    [BrowsableAttribute(false)]
+    public event EventHandler ValueChanged;
+
+    [BrowsableAttribute(false)]
+    public event EventHandler LongValueChanged;
