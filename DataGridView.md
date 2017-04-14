@@ -1,7 +1,7 @@
 
 ## Column generation
 
-## Methods for adding read-only text and check columns
+## Adding read-only text and check columns
 
     AddTextColumn(string DataPropertyName, string HeaderText, string ToolTipText)
     AddCheckColumn(string DataPropertyName, string HeaderText, string ToolTipText)
