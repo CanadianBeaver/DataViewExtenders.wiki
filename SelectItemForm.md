@@ -1,8 +1,6 @@
 SelectItemForm is a dialogue form which is using for select an item from lists such as _IEnumerable_ or _DataTable_. Also, the SelectItemForm has ability to search items by criteria.
 
-![SelectItemForm](https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/wiki_img_03.png)
-
-## Using the SelectItemForm
+## Simple using SelectItemForm
 
         var items = new Dictionary<int, string>();
         items.Add(1, "First value");
@@ -15,6 +13,10 @@ SelectItemForm is a dialogue form which is using for select an item from lists s
           form.dataGrid.AddTextColumn("value", "Value").SetAutoSizeFillStyle(50);
           form.ShowDialog();
         }
+
+![SelectItemForm](https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/wiki_img_03.png)
+
+## The methods
 
 In additional, SelectItemForm provides methods for setting text on Header and Footer:
 
