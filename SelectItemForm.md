@@ -1,4 +1,4 @@
-SelectItemForm is a dialogue form which is using for select an item from lists such as _IEnumerable_ or _DataTable_. Also, the SelectItemForm has ability to sort and search items by criteria.
+SelectItemForm is a dialogue form which is using for select an item from lists such as _IEnumerable_ or _DataTable_. Also, the SelectItemForm has ability to sort items by clicking on the column's headers and filtering items by criteria from the TextBox control.
 
 This page describes how to show items on the SelectItemForm. For selecting items, please see the [Static methods of SelectItemForm](../wiki/Static-methods-of-SelectItemForm) page.
 
