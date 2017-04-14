@@ -2,8 +2,6 @@ SelectItemForm is a dialogue form which is using for select an item from lists s
 
 > This page describes how to show items on the SelectItemForm. For selecting items, please see the [Static methods of SelectItemForm](../wiki/Static-methods-of-SelectItemForm) page.
 
-The big point is on the dataGrid property which can be configured by [DataGridView extenders](../wiki/DataGridView)
-
 ## Using SelectItemForm for showing data
 
     class Person
@@ -20,6 +18,10 @@ The big point is on the dataGrid property which can be configured by [DataGridVi
     SelectItemForm.ShowData(persons, "People");
 
 ![SelectItemForm](https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/wiki_img_05.png)
+
+## Configure visualization on DataGridView
+
+The big point of the SelectItemForm is on the dataGrid property which can be configured by [DataGridView extenders](../wiki/DataGridView)
 
 ### IEnumerable
 
