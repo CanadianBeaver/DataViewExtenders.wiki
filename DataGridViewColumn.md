@@ -1,6 +1,4 @@
-These extenders provide a lot of style settings.
-
-The main method is:
+These extenders provide a lot of style settings. The main method is:
 
     SetStyles(int Width, 
               DataGridViewContentAlignment Alignment,
