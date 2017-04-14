@@ -6,6 +6,24 @@ The big point is on the dataGrid property which can be configured by [DataGridVi
 
 ## Simple using SelectItemForm
 
+    class Person
+    {
+      public string FirtName { get; set; }
+      public string LastName { get; set; }
+    }
+
+    var persons = new List<Person>();
+    persons.Add(new Person() { FirtName = "Scott", LastName = "Fridder" });
+    persons.Add(new Person() { FirtName = "Elvin", LastName = "Kart" });
+    persons.Add(new Person() { FirtName = "Peruta", LastName = "Zambi" });
+    persons.Add(new Person() { FirtName = "Rokar", LastName = "Bansheer" });
+    var items = new BindingList<Person>(persons);
+    SelectItemForm.ShowData(items, "People");
+
+![SelectItemForm](https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/wiki_img_05.png)
+
+## Using SelectItemForm with IEnumerable
+
     var items = new Dictionary<int, string>();
     items.Add(1, "First value");
     items.Add(2, "Second value");
