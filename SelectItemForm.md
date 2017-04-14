@@ -17,6 +17,7 @@ The SelectItemForm can automatically detect properties or columns from DataSourc
     persons.Add(new Person() { FirtName = "Elvin", LastName = "Kart" });
     persons.Add(new Person() { FirtName = "Peruta", LastName = "Zambi" });
     persons.Add(new Person() { FirtName = "Rokar", LastName = "Bansheer" });
+
     SelectItemForm.ShowData(persons, "People");
 
 ![SelectItemForm](https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/wiki_img_05.png)
