@@ -51,37 +51,3 @@ The SelectItemForm provides two methods for showing the text on Header and Foote
     public void SetHeaderText(string Text)
 
     public void SetFooterText(string Text)
-
-## The static methods
-
-The main static method for selecting an item from IEnumerable: 
-
-    public static T GetSelectedRow<T>(
-                        string Text, string HeaderText, 
-                        IEnumerable<T> DataSource, T SelectedRow, 
-                        params SelectItemForm.ColumnDefinition[] Columns)
-
-The main static method for selecting DataRow from typed or untyped DataTable: 
-
-    public static T GetSelectedRow<T>(
-                        DataTable DataSource, T SelectedRow, 
-                        params SelectItemForm.ColumnDefinition[] Columns) 
-                    where T : DataRow
-
-The main static method for selecting untyped DataRow from any DataSource: 
-
-    public static DataRow GetSelectedRow(
-                              object DataSource, 
-                              string ValueMember = null, 
-                              string DisplayMember = null, 
-                              object SelectedValue = null, 
-                              bool AutoGenerateColumns = false)
-
-The main static method for showing data from any DataSource: 
-
-    public static DialogResult
-                      ShowData(
-                          object DataSource, 
-                          string Text, string HeaderText, 
-                          params SelectItemForm.ColumnDefinition[] Columns)
-
