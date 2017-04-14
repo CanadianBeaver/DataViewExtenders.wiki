@@ -7,9 +7,9 @@ SelectItemForm is a dialogue form which is using for select an item from lists s
     // items = Created typed _DataTable_ or _IEnumerable_ with data
     using (var form = SelectItemForm.CreateFormWithoutColumns(items, "Title"))
     {
-        form.viewGrid.AddTextColumn("ColumnName#1", "ColumnHeader#1");
-        form.viewGrid.AddTextColumn("ColumnName#2", "ColumnHeader#2");
-        form.viewGrid.AddTextColumn("ColumnName#3", "ColumnHeader#3");
+        form.dataGrid.AddTextColumn("ColumnName#1", "ColumnHeader#1");
+        form.dataGrid.AddTextColumn("ColumnName#2", "ColumnHeader#2");
+        form.dataGrid.AddTextColumn("ColumnName#3", "ColumnHeader#3");
         form.ShowDialog(); 
     }
 
