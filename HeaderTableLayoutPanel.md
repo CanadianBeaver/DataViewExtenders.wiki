@@ -16,7 +16,8 @@ The _CaptionStyle_ property is enum of _HighlightCaptionStyle_ type. This proper
 
     public enum HighlightCaptionStyle
     {
-      ForeColor, HighlightColor, ForeStyle, HighlightStyle, NavisionAxaptaStyle, GroupBoxStyle
+      ForeColor, HighlightColor, ForeStyle, HighlightStyle, 
+      NavisionAxaptaStyle, GroupBoxStyle
     }
 
     [Browsable(true), DefaultValue(HighlightCaptionStyle.ForeColor), 
