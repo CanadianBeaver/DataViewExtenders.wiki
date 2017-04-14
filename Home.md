@@ -19,3 +19,11 @@ Usage the FlowLayoutPanel:
           new FieldDataDescriptor("Header#2", tbl1.Column2)),
         new GroupDataDescriptor("GroupName#2",
           new FieldDataDescriptor("Header#3", tbl1.Column3)));
+
+
+## Supported .NET Frameworks
+
+_DataViewExtenders_ uses special things that were introduced in .NET Framework 4.0: 
+- Extension Methods (introduced in .NET Framework 3.5)
+- String.IsNullOrWhiteSpace method
+- Tuple Class
