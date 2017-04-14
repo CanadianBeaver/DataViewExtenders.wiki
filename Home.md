@@ -1,6 +1,6 @@
 Welcome to the DataViewExtenders wiki!
 
-Usage for DataGridView:
+Usage the DataGridView:
 
     var tbl1 = CreateAndLoadDataTable();
     ...
@@ -11,7 +11,7 @@ Usage for DataGridView:
     gridView.PrepareStyleForEditingData();
     gridView.AddDataRowStateDrawingInRowHeaders();
 
-Usage for FlowLayoutPanel:
+Usage the FlowLayoutPanel:
 
     layoutPanel.GenerateGroups(BindingSource, 
         new GroupDataDescriptor("GroupName#1",
