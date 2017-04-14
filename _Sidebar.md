@@ -2,6 +2,7 @@
 
 Extenders:  
 [DataGridView](../wiki/DataGridView)
+[DataGridViewColumn](../wiki/DataGridViewColumn)
 [FlowLayoutPanel](../wiki/FlowLayoutPanel)
 [TableLayoutPanel](../wiki/TableLayoutPanel)
 
