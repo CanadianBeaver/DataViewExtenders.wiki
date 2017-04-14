@@ -18,7 +18,7 @@ The _CaptionStyle_ property is enum of _HighlightCaptionStyle_ type. This proper
      Category("Header"), Description("Drawing header style")]
     public HighlightCaptionStyle CaptionStyle { get; set; }
 
-The _HighlightCaptionStyle_ enum can be _ForeColor_, _HighlightColor_, _HighlightStyle_, _NavisionAxaptaStyle_, _GroupBoxStyle_:
+The _HighlightCaptionStyle_ enum can be _ForeColor_, _HighlightColor_, _ForeStyle_, _HighlightStyle_, _NavisionAxaptaStyle_, _GroupBoxStyle_:
 
     public enum HighlightCaptionStyle
     {
