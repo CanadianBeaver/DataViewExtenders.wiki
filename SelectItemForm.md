@@ -2,17 +2,17 @@ SelectItemForm is a dialogue form which is using for select an item from lists s
 
 ## Simple using SelectItemForm
 
-        var items = new Dictionary<int, string>();
-        items.Add(1, "First value");
-        items.Add(2, "Second value");
-        items.Add(3, "More values...");
-        using (var form = SelectItemForm.CreateFormWithoutColumns(
-                            items, "My values", "These values are mine"))
-        {
-          form.dataGrid.AddTextColumn("key", "Key").SetNumberStyle();
-          form.dataGrid.AddTextColumn("value", "Value").SetAutoSizeFillStyle(50);
-          form.ShowDialog();
-        }
+    var items = new Dictionary<int, string>();
+    items.Add(1, "First value");
+    items.Add(2, "Second value");
+    items.Add(3, "More values...");
+    using (var form = SelectItemForm.CreateFormWithoutColumns(
+                          items, "My values", "These values are mine"))
+    {
+      form.dataGrid.AddTextColumn("key", "Key").SetNumberStyle();
+      form.dataGrid.AddTextColumn("value", "Value").SetAutoSizeFillStyle(50);
+      form.ShowDialog();
+    }
 
 ![SelectItemForm](https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/wiki_img_03.png)
 
