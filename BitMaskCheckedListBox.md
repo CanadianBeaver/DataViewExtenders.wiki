@@ -18,6 +18,10 @@ This is a bitmask with 64 bit capabilities. Can be used for lists with up to 64 
 
 Also, BitMaskCheckedListBox implements two methods for getting and setting items. These methods can be used with lists of more than 64 items.
 
-> bool[] GetValues() - return an array of item's states (checked/unchecked), that represents each item from BitMaskCheckedListBox
->
-> void SetValues(bool[] Values) - set the item's state (checked/unchecked) for each item from BitMaskCheckedListBox
+    public bool[] GetValues()
+
+This method returns an array of item's states (checked/unchecked), that represents each item from BitMaskCheckedListBox
+
+    public void SetValues(bool[] Values) 
+
+This method sets the item's state (checked/unchecked) for each item from BitMaskCheckedListBox
