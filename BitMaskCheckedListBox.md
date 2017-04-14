@@ -1,8 +1,8 @@
-BitMaskCheckedListBox displays a ListBox which is bound to a [BitMask](https://en.wikipedia.org/wiki/Mask_%28computing%29) and in which a check box is displayed to the left of each item.
+BitMaskCheckedListBox is a WinForms control that displays a ListBox which is bound to a [BitMask](https://en.wikipedia.org/wiki/Mask_%28computing%29) and in which a check box is displayed to the left of each item.
 
 ![BitMaskCheckedListBox](https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/wiki_img_01.png)
 
-The BitMaskCheckedListBox implements two properties that can be bound to int or long types. Also, BitMaskCheckedListBox implements two methods for getting and setting items. These methods can be used with lists of more than 64 items. 
+The BitMaskCheckedListBox implements two properties that can be bound to int or long types, implements two methods for getting and setting items that can be used with lists of more than 64 items. Also, the BitMaskCheckedListBox implements two events for catching value changes.
 
 ## Properties
 
