@@ -20,20 +20,20 @@ This is a bitmask with 64 bit capabilities. Can be used for lists with up to 64 
 
 ## Methods
 
+Method GetValues returns an array of item's states (checked/unchecked), that represents each item from BitMaskCheckedListBox:
+
     public bool[] GetValues()
 
-This method returns an array of item's states (checked/unchecked), that represents each item from BitMaskCheckedListBox
+Next method called SetValues sets the item's state (checked/unchecked) for each item from BitMaskCheckedListBox:
 
     public void SetValues(bool[] Values) 
 
-This method sets the item's state (checked/unchecked) for each item from BitMaskCheckedListBox
-
 ## Events
+
+These events are raised when Value or LongValue properties have been changed:
 
     [BrowsableAttribute(false)]
     public event EventHandler ValueChanged;
 
     [BrowsableAttribute(false)]
     public event EventHandler LongValueChanged;
-
-These events are raised when Value or LongValue properties have been changed.
