@@ -2,12 +2,11 @@ Welcome to the DataViewExtenders wiki!
 
 Usage:
 
-    var tbl1 = CreateAndLoadDatatable();
-    // praparing Grids
-    this.departmentsGridView.GenerateColumns(this.departmentsBindingSource, 
-        new ColumnDataDescriptor("Department", tbl1.DepartmentNameColumn),
-        new ColumnDataDescriptor("Is closed?", tbl1.IsClosedColumn),
-        new ColumnDataDescriptor("Group", tbl1.CompanyGroupColumn),
-        new ColumnDataDescriptor("Remarks", tbl1.RemarksColumn, FillWeight: 100));
-    this.departmentsGridView.PrepareStyleForEditingData();
-    this.departmentsGridView.AddDataRowStateDrawingInRowHeaders();
+    var tbl1 = CreateAndLoadDataTable();
+    ...
+    gridView.GenerateColumns(BindingSource, 
+        new ColumnDataDescriptor("Header#1", tbl1.Column1),
+        new ColumnDataDescriptor("Header#2", tbl1.Column2),
+        new ColumnDataDescriptor("Header#3", tbl1.Column3, FillWeight: 100));
+    gridView.PrepareStyleForEditingData();
+    gridView.AddDataRowStateDrawingInRowHeaders();
