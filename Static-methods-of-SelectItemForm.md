@@ -29,13 +29,5 @@ The main static method for selecting untyped DataRow from any DataSource:
                               object SelectedValue = null, 
                               bool AutoGenerateColumns = false)
 
-## Other types
 
-The main static method for showing data from any DataSource: 
-
-    public static DialogResult
-                      ShowData(
-                          object DataSource, 
-                          string Text, string HeaderText, 
-                          params SelectItemForm.ColumnDefinition[] Columns)
 
