@@ -17,11 +17,13 @@ This class is used in all static methods of the SelectItemForm and describes col
 
 There is a special static method on the SelectItemForm which helps in creating column:
 
-    public static ColumnDefinition CreateColumnDefinition(string HeaderText, 
-             string DataPropertyName,
-             DataGridViewContentAlignment ContentAlignment = DataGridViewContentAlignment.NotSet, 
-             float? FillWeight = null, 
-             SqlDbType DataPropertyType = SqlDbType.NVarChar)
+    public static ColumnDefinition 
+        CreateColumnDefinition(
+            string HeaderText, 
+            string DataPropertyName,
+            DataGridViewContentAlignment ContentAlignment = DataGridViewContentAlignment.NotSet, 
+            float? FillWeight = null, 
+            SqlDbType DataPropertyType = SqlDbType.NVarChar)
 
 ## IEnumerable
 
