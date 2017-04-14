@@ -4,6 +4,8 @@ SelectItemForm is a dialogue form which is using for select an item from lists s
 
 ## Using SelectItemForm for showing data
 
+The SelectItemForm can automatically detect properties or columns from DataSource:
+
     class Person
     {
       public string FirtName { get; set; }
