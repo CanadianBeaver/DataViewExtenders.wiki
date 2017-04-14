@@ -49,15 +49,3 @@ The main static method for selecting DataRow from typed or untyped DataTable:
                         DataTable DataSource, T SelectedRow, 
                         params SelectItemForm.ColumnDefinition[] Columns) 
                     where T : DataRow
-
-The main static method for selecting untyped DataRow from any DataSource: 
-
-    public static DataRow GetSelectedRow(
-                              object DataSource, 
-                              string ValueMember = null, 
-                              string DisplayMember = null, 
-                              object SelectedValue = null, 
-                              bool AutoGenerateColumns = false)
-
-
-
