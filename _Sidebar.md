@@ -1,6 +1,6 @@
 [Home](../wiki/)
 
-Extenders: 
+Extenders:   
 DataGridView
 FlowLayoutPanel
 TableLayoutPanel
@@ -8,7 +8,7 @@ TableLayoutPanel
 Features:
 
 
-Components: 
+Components:   
 [BitMaskCheckedListBox](../wiki/BitMaskCheckedListBox)
 [HeaderTableLayoutPanel](../wiki/HeaderTableLayoutPanel)
 [SelectItemForm](../wiki/SelectItemForm)
