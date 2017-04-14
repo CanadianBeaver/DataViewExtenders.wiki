@@ -2,6 +2,7 @@ SelectItemForm is a dialogue form which is using for select an item from lists s
 
 > This page describes how to select an item on the SelectItemForm. For showing items, please see the [SelectItemForm](../wiki/SelectItemForm) page.
 
+## IEnumerable
 
 The main static method for selecting an item from IEnumerable: 
 
@@ -9,6 +10,8 @@ The main static method for selecting an item from IEnumerable:
                         string Text, string HeaderText, 
                         IEnumerable<T> DataSource, T SelectedRow, 
                         params SelectItemForm.ColumnDefinition[] Columns)
+
+## DataTable and DataRows
 
 The main static method for selecting DataRow from typed or untyped DataTable: 
 
