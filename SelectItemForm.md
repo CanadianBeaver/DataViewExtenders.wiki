@@ -44,9 +44,9 @@ SelectItemForm is a dialogue form which is using for select an item from lists s
 
 ![SelectItemForm](https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/wiki_img_04.png)
 
-## The methods
+## Additional methods
 
-In additional, SelectItemForm provides methods for setting text on Header and Footer:
+The SelectItemForm provides a few methods for setting text on Header and Footer:
 
     public void SetHeaderText(string Text)
 
