@@ -35,3 +35,5 @@ This method sets the item's state (checked/unchecked) for each item from BitMask
 
     [BrowsableAttribute(false)]
     public event EventHandler LongValueChanged;
+
+These events are raised when Value or LongValue properties have been changed.
