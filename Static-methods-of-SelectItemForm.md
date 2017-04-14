@@ -15,7 +15,7 @@ This class is used in all static methods of the SelectItemForm and describes col
       public SqlDbType DataPropertyType;
     }
 
-There is a special static method on the SelectItemForm which is contributes in creating column:
+There is a special static method on the SelectItemForm which helps in creating column:
 
     public static ColumnDefinition CreateColumnDefinition(string HeaderText, 
              string DataPropertyName,
