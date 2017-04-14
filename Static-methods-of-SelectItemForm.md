@@ -25,11 +25,11 @@ There is a special static method on the SelectItemForm which helps in creating c
             float? FillWeight = null, 
             SqlDbType DataPropertyType = SqlDbType.NVarChar)
 
-_HeaderText_ is a text for column's header,
-_DataPropertyName_ is the name of the property in IEnumerable or ColumnName in the DataTable,
-_ContentAlignment_ describes how will cell's content align,
-_FillWeight_ represents the width of the column when it is in fill mode
-_DataPropertyType_ - describes data type of column
+_HeaderText_ is a text for column's header,  
+_DataPropertyName_ is the name of the property in IEnumerable or ColumnName in the DataTable,  
+_ContentAlignment_ describes how will cell's content align,  
+_FillWeight_ represents the width of the column when it is in fill mode,  
+_DataPropertyType_ - describes data type of column  
 
 ## IEnumerable
 
