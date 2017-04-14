@@ -2,6 +2,27 @@ SelectItemForm is a dialogue form which is using for select an item from lists s
 
 > This page describes how to select an item on the SelectItemForm. For showing items, please see the [SelectItemForm](../wiki/SelectItemForm) page.
 
+## ColumnDefinition class
+
+This class is used in all static methods of the SelectItemForm and describes columns on the dataGrid property.
+
+    public class ColumnDefinition
+    {
+      public string HeaderText;
+      public string DataPropertyName;
+      public DataGridViewContentAlignment ContentAlignment;
+      public float? FillWeight;
+      public SqlDbType DataPropertyType;
+    }
+
+There is a special static method on the SelectItemForm which is contributes in creating column:
+
+    public static ColumnDefinition CreateColumnDefinition(string HeaderText, 
+             string DataPropertyName,
+             DataGridViewContentAlignment ContentAlignment = DataGridViewContentAlignment.NotSet, 
+             float? FillWeight = null, 
+             SqlDbType DataPropertyType = SqlDbType.NVarChar)
+
 ## IEnumerable
 
 The main static method for selecting an item from IEnumerable: 
