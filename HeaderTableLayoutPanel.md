@@ -12,13 +12,13 @@ The _CaptionText_ property contains a text for showing. If this property is _str
      Category("Header"), Description("Header text")]
     public string CaptionText { get; set; } 
 
-The _CaptionStyle_ property is enum of _HighlightCaptionStyle_ type. This property points a drawing style. It can be: _ForeColor_, _HighlightColor_, _HighlightStyle_, _NavisionAxaptaStyle_, _GroupBoxStyle_ (see the image above):
+The _CaptionStyle_ property is enum of _HighlightCaptionStyle_ type. This property points a drawing style (see the image above):
 
     [Browsable(true), DefaultValue(HighlightCaptionStyle.ForeColor), 
      Category("Header"), Description("Drawing header style")]
     public HighlightCaptionStyle CaptionStyle { get; set; }
 
-The _HighlightCaptionStyle_ enum is defined as:
+The _HighlightCaptionStyle_ enum can be _ForeColor_, _HighlightColor_, _HighlightStyle_, _NavisionAxaptaStyle_, _GroupBoxStyle_:
 
     public enum HighlightCaptionStyle
     {
