@@ -32,6 +32,7 @@ The big point of the SelectItemForm is on the dataGrid property which can be con
     items.Add(1, "First value");
     items.Add(2, "Second value");
     items.Add(3, "More values...");
+
     using (var form = SelectItemForm.CreateFormWithoutColumns(
                           items, "My values", "These values are mine"))
     {
