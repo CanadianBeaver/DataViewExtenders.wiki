@@ -5,8 +5,8 @@ DataGridView
 FlowLayoutPanel
 TableLayoutPanel
 
-Features:
-
+Features:  
+f
 
 Components:  
 [BitMaskCheckedListBox](../wiki/BitMaskCheckedListBox)
