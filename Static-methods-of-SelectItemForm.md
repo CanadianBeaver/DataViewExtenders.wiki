@@ -31,7 +31,7 @@ _ContentAlignment_ describes how will cell's content align,
 _FillWeight_ represents the width of the column when it is in fill mode,  
 _DataPropertyType_ - describes data type of column.  
 
-## IEnumerable
+## Choose an item from IEnumerable
 
 There are several static methods for selecting an item from IEnumerable. The main of them is:
 
@@ -41,7 +41,7 @@ There are several static methods for selecting an item from IEnumerable. The mai
                         T SelectedRow, 
                         params SelectItemForm.ColumnDefinition[] Columns)
 
-## DataTable and DataRows
+## Choose a DataRow from DataTable
 
 The main static method for selecting DataRow from typed or untyped DataTable: 
 
