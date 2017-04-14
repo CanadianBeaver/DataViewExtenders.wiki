@@ -27,11 +27,12 @@ There is a special static method on the SelectItemForm which helps in creating c
 
 ## IEnumerable
 
-The main static method for selecting an item from IEnumerable: 
+There are several static methods for selecting an item from IEnumerable. The main of them is:
 
     public static T GetSelectedRow<T>(
                         string Text, string HeaderText, 
-                        IEnumerable<T> DataSource, T SelectedRow, 
+                        IEnumerable<T> DataSource, 
+                        T SelectedRow, 
                         params SelectItemForm.ColumnDefinition[] Columns)
 
 ## DataTable and DataRows
