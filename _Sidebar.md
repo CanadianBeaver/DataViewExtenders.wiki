@@ -6,7 +6,7 @@ Extenders:
 [TableLayoutPanel](../wiki/TableLayoutPanel)
 
 Features:  
-[Static methods of SelectItemForm](../wiki/Static-methods-of-SelectItemForm)
+[SelectItemForm (static methods)](../wiki/Static-methods-of-SelectItemForm)
 
 Components:  
 [BitMaskCheckedListBox](../wiki/BitMaskCheckedListBox)
