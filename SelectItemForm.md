@@ -4,11 +4,12 @@ SelectItemForm is a dialogue form which is using for select an item from lists s
 
 ## Using the SelectItemForm
 
-    // result = Created typed DataTable with data
-    using (var form = SelectItemForm.CreateFormWithoutColumns(result, "History"))
+    // items = Created typed _DataTable_ or _IEnumerable_ with data
+    using (var form = SelectItemForm.CreateFormWithoutColumns(items, "Title"))
     {
-        form.viewGrid.AddTextColumn(result.NumberColumn.ColumnName, "Number");
-        form.viewGrid.AddTextColumn(result.StatusColumn.ColumnName, "Status");
+        form.viewGrid.AddTextColumn("ColumnName#1", "ColumnHeader#1");
+        form.viewGrid.AddTextColumn("ColumnName#2", "ColumnHeader#2");
+        form.viewGrid.AddTextColumn("ColumnName#3", "ColumnHeader#3");
         form.ShowDialog(); 
     }
 
