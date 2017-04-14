@@ -16,6 +16,28 @@ SelectItemForm is a dialogue form which is using for select an item from lists s
 
 ![SelectItemForm](https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/wiki_img_03.png)
 
+## Using SelectItemForm with DataTable
+
+    var items = new DataTable();
+    items.Columns.AddRange(new DataColumn[] {
+        new DataColumn("ID", typeof(byte)),
+        new DataColumn("Group", typeof(string)),
+        new DataColumn("Remarks", typeof(string))});
+    items.Columns[0].Unique = true;
+    items.Columns[2].AllowDBNull = true;
+    items.Rows.Add(0, "Default");
+    items.Rows.Add(1, "Regular", "Regular group");
+    items.Rows.Add(2, "RG+Bonus", "Regular group with bonuses");
+    items.Rows.Add(3, "RET");
+    items.Rows.Add(4, "BIN");
+    using (var form = SelectItemForm.CreateFormWithoutColumns(items, "Groups"))
+    {
+      form.dataGrid.AddTextColumn(items.Columns[0].ColumnName, "ID").SetNumberStyle();
+      form.dataGrid.AddTextColumn(items.Columns[1].ColumnName, "Group");
+      form.dataGrid.AddTextColumn(items.Columns[2].ColumnName, "Remarks").SetAutoSizeFillStyle(50);
+      form.ShowDialog();
+    }
+
 ## The methods
 
 In additional, SelectItemForm provides methods for setting text on Header and Footer:
