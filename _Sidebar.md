@@ -1,12 +1,12 @@
 [Home](../wiki/)
 
 Extenders:  
-DataGridView
-FlowLayoutPanel
-TableLayoutPanel
+[DataGridView](../wiki/DataGridView)
+[FlowLayoutPanel](../wiki/FlowLayoutPanel)
+[TableLayoutPanel](../wiki/TableLayoutPanel)
 
 Features:  
-f
+
 
 Components:  
 [BitMaskCheckedListBox](../wiki/BitMaskCheckedListBox)
