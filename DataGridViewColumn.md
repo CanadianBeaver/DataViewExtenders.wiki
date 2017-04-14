@@ -1,8 +1,14 @@
 These extenders provide a lot of style settings.
 
+The main method is:
+
     SetStyles(int Width, 
-              DataGridViewContentAlignment Alignment = DataGridViewContentAlignment.MiddleLeft,
-              string Format = null)
+              DataGridViewContentAlignment Alignment,
+              string Format)
+
+Width - width of the column
+Alignment - indicating the position of the cell content, default value is DataGridViewContentAlignment.MiddleLeft
+Format - format string applied to the textual content, default value is null
 
     SetAutoSizeFillStyle(int MinimumWidth, float FillWeight = 100)
 
@@ -22,7 +28,7 @@ These extenders provide a lot of style settings.
 
     SetDateTimeWithSecondsStyle(int Width = 160)
 
-Executing can be joined, because these methods return the initial column:
+Execution can be combined, because these methods return the initial column:
 
     column.SetDateTimeStyle().SetAutoSizeFillStyle(100);
 
