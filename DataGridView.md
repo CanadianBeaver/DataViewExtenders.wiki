@@ -1,7 +1,7 @@
 
 ## Column generation
 
-TODO: write...
+    GenerateColumns(object DataSource, params ColumnDataDescriptor[] Columns)
 
 ## Adding read-only text and check columns
 
