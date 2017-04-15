@@ -8,6 +8,7 @@ Extenders:
 
 Features:  
 [SelectItemForm](../wiki/Static-methods-of-SelectItemForm)
+[Settings](../wiki/Settings)
 
 Components:  
 [BitMaskCheckedListBox](../wiki/BitMaskCheckedListBox)
