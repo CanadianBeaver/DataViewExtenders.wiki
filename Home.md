@@ -24,10 +24,15 @@ These extenders simplify the work with data-bound in WinForms.
         new FieldDataDescriptor("Header3", "Column3Name"));
 
 ## Big example
+    
+    var Database = ...; // create typed DataSet 
 
     // praparing Grids
     var tbl1 = this.Database.Departments;
-    this.departmentsGridView.GenerateColumns(this.departmentsBindingSource, 
+    var departmentsBindingSource = new System.Windows.Forms.BindingSource(this.components);
+    departmentsBindingSource.DataMember = Database.Departments.TableName;
+    departmentsBindingSource.DataSource = Database;
+    this.departmentsGridView.GenerateColumns(departmentsBindingSource, 
       new ColumnDataDescriptor("Department", tbl1.DepartmentNameColumn),
       new ColumnDataDescriptor("Is closed?", tbl1.IsClosedColumn),
       new ColumnDataDescriptor("Group", tbl1.CompanyGroupColumn),
@@ -36,8 +41,11 @@ These extenders simplify the work with data-bound in WinForms.
     this.departmentsGridView.AddDataRowStateDrawingInRowHeaders();
 
     var tbl2 = this.Database.Employees;
+    var employeesBindingSource = new System.Windows.Forms.BindingSource(this.components);
+    employeesBindingSource.DataMember = Database.Employees.TableName;
+    employeesBindingSource.DataSource = Database;
     var _salaryGroups = daoDataSet.CreateSalaryGroupsLookupTable();
-    this.employeesGridView.GenerateColumns(this.employeesBindingSource,
+    this.employeesGridView.GenerateColumns(employeesBindingSource,
       new ColumnDataDescriptor("Employee", tbl2.EmployeeNameColumn, FillWeight: 100),
       new ColumnDataDescriptor("Department", tbl2.DepartmentIDColumn, DataSource: tbl1, ValueMember: tbl1.DepartmentIDColumn.ColumnName, DisplayMember: tbl1.DepartmentNameColumn.ColumnName),
       new ColumnDataDescriptor("Phone", tbl2.PhoneNumberColumn, Mode: ColumnEditorMode.TextBox, FormatValueMethod: new FormatValueDelegate(this.FormatPhoneValue)),
@@ -48,7 +56,7 @@ These extenders simplify the work with data-bound in WinForms.
     this.employeesGridView.AddDataRowStateDrawingInRowHeaders();
 
     // preparing Panels
-    this.departmentsPanel.GenerateGroups(this.toolTip, this.departmentsBindingSource, 
+    this.departmentsPanel.GenerateGroups(this.toolTip, departmentsBindingSource, 
       new GroupDataDescriptor("Identifications",
         new FieldDataDescriptor("ID", tbl1.DepartmentIDColumn, IsReadOnly: true),
         new FieldDataDescriptor("Department", tbl1.DepartmentNameColumn)),
@@ -58,7 +66,7 @@ These extenders simplify the work with data-bound in WinForms.
       new GroupDataDescriptor("Additions",
         new FieldDataDescriptor("Remarks", tbl1.RemarksColumn)));
 
-    this.employeesPanel.GenerateGroups(this.toolTip, this.employeesBindingSource, 
+    this.employeesPanel.GenerateGroups(this.toolTip, employeesBindingSource, 
       new GroupDataDescriptor("Identifications",
         new FieldDataDescriptor("ID", tbl2.EmployeeIDColumn, IsReadOnly: true),
         new FieldDataDescriptor("Employee", tbl2.EmployeeNameColumn),
