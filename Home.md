@@ -6,8 +6,6 @@ These extenders simplify the work with data-bound in WinForms.
         new ColumnDataDescriptor("Header1", "Column1Name"),
         new ColumnDataDescriptor("Header2", "Column2Name"),
         new ColumnDataDescriptor("Header3", "Column3Name", FillWeight: 100));
-    gridView.PrepareStyleForEditingData();
-    gridView.AddDataRowStateDrawingInRowHeaders();
 
 ##### Usage the FlowLayoutPanel:
 
