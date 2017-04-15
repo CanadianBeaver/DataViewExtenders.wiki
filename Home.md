@@ -23,8 +23,8 @@ These extenders simplify the work with data-bound in WinForms.
 ##### Usage the TableLayoutPanel:
 
     layoutPanel.GenerateFields(DataSource, 
-          new FieldDataDescriptor("Header#1", tbl1.Column1),
-          new FieldDataDescriptor("Header#2", tbl1.Column2)));
+        new FieldDataDescriptor("Header#1", tbl1.Column1),
+        new FieldDataDescriptor("Header#2", tbl1.Column2)));
 
 ## Supported .NET Frameworks
 
