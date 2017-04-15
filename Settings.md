@@ -14,7 +14,7 @@ Two setting are for describe HeaderTableLayoutPanel parameters during generation
 _CaptionStyle_ of CBComponents.HeaderTableLayoutPanel.HighlightCaptionStyle type
 _CaptionLineWidth_ of byte
 
-## Examples of using
+## Example of using
 
     public MainForm()
     {
