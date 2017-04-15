@@ -1,8 +1,9 @@
-Group generator that works on group and field data descriptions:
+## Group generation
 
-    public static void GenerateGroups(this FlowLayoutPanel groupPanel, 
-                           object DataSource, params GroupDataDescriptor[] Groups)
+    GenerateGroups(object DataSource, params GroupDataDescriptor[] Groups)
 
-    public static void GenerateGroups(this FlowLayoutPanel groupPanel, ToolTip toolTip, 
-                           object DataSource, params GroupDataDescriptor[] Groups)
-    
+ColumnDataDescriptor helps the generator to recognize the created column:
+
+    GroupDataDescriptor(string CaptionText, params FieldDataDescriptor[] Fields)
+
+ 
