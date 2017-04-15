@@ -32,4 +32,4 @@ For example:
 
 ![AddDataRowStateDrawingInRowHeaders](https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/wiki_img_06.png)
 
-In addition, there are two versions of the AddDataRowStateDrawingInRowHeaders method without parameters which uses default colours.
+In addition, there are two versions of the AddDataRowStateDrawingInRowHeaders method without parameters that use default colours.
