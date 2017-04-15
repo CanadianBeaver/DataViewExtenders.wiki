@@ -14,7 +14,11 @@ _ToolTipText_ is a text for ToolTip on column header.
 
 ## Preparations
 
-TODO: write...
+Following methods have been implemented for preparing the DataGridView for displaying or editing data: 
+
+    PrepareStyleForShowingData();
+    PrepareStyleForEditingData();
+    PrepareStyleForShowingReportData();
 
 ## Visual styles
 
