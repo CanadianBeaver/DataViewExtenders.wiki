@@ -23,7 +23,6 @@ _CaptionLineWidth_ of byte
       CBComponents.Settings.Images.SelectRowImage = image1;
       CBComponents.Settings.Images.ClearFieldImage = image2;
 
-
       CBComponents.Settings.HeaderTableLayoutPanel.CaptionLineWidth = 2;
       CBComponents.Settings.HeaderTableLayoutPanel.CaptionStyle =
           HeaderTableLayoutPanel.HighlightCaptionStyle.NavisionAxaptaStyle;
