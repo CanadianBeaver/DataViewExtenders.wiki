@@ -12,6 +12,10 @@ where _DataPropertyName_ is a name of property or column name,
 _HeaderText_ is a text of colum header,  
 _ToolTipText_ is a text for ToolTip on column header.
 
+## Preparations
+
+TODO: write...
+
 ## Visual styles
 
 DataGridView can show the coloured DataRowState on his row Header
