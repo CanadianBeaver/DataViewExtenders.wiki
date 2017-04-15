@@ -3,7 +3,7 @@
 
     GenerateColumns(object DataSource, params ColumnDataDescriptor[] Columns)
 
-ColumnDataDescriptor helps to the generator recognize for created column:
+ColumnDataDescriptor helps the generator to recognize the created column:
 
     ColumnDataDescriptor(string HeaderText, DataColumn Column, 
         ColumnEditorMode Mode = ColumnEditorMode.Auto,
