@@ -27,3 +27,4 @@ For example:
         Color.FromArgb(0x99, 0xFF, 0x66, 0x00), 
         true);
 
+![AddDataRowStateDrawingInRowHeaders](https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/wiki_img_06.png)
