@@ -3,6 +3,20 @@
 
     GenerateColumns(object DataSource, params ColumnDataDescriptor[] Columns)
 
+ColumnDataDescriptor helps to the generator recognize for created column:
+
+    ColumnDataDescriptor(string HeaderText, DataColumn Column, 
+        ColumnEditorMode Mode = ColumnEditorMode.Auto,
+        EditorDataStyle? Style = null, 
+        float? FillWeight = null, 
+        object NullValue = null, 
+        bool IsReadOnly = false,
+        object DataSource = null, 
+        string ValueMember = null, 
+        string DisplayMember = null,
+        GetListBoxItemsDelegate GetListBoxItemsMethod = null,
+        FormatValueDelegate FormatValueMethod = null)
+
 ## Adding read-only text and check columns
 
     AddTextColumn(string DataPropertyName, string HeaderText, string ToolTipText)
