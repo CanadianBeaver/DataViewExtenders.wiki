@@ -78,6 +78,8 @@ These extenders simplify the work with data-bound in WinForms.
         new FieldDataDescriptor("Group", tbl2.SalaryGroupColumn, Mode: FieldEditorMode.ListBox, DataSource: _salaryGroups, ValueMember: _salaryGroups.Columns[0].ColumnName, DisplayMember: _salaryGroups.Columns[1].ColumnName),
         new FieldDataDescriptor("Salary", tbl2.SalaryColumn, Style: EditorDataStyle.Money)));
 
+![Preview](https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/img_01.png)
+
 ## Supported .NET Frameworks
 
 _DataViewExtenders_ use special things that were introduced in .NET Framework 4.0: 
