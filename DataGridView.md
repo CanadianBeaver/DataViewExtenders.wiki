@@ -1,6 +1,8 @@
 
 ## Column generation
 
+TODO: write...
+
 ## Adding read-only text and check columns
 
     AddTextColumn(string DataPropertyName, string HeaderText, string ToolTipText)
