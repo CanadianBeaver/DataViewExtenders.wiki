@@ -2,8 +2,10 @@
 
     GenerateGroups(object DataSource, params GroupDataDescriptor[] Groups)
 
-ColumnDataDescriptor helps the generator to recognize the created column:
+GroupDataDescriptor helps the generator to recognize the created group:
 
     GroupDataDescriptor(string CaptionText, params FieldDataDescriptor[] Fields)
 
- 
+Each group has a caption text and array of fields that will be used for generating data-bound controls.
+
+After executing _GenerateGroups_ method, the FlowLayoutPanel will contain [HeaderTableLayoutPanel](../wiki/HeaderTableLayoutPanel) for each group in _Groups_ parameter.
