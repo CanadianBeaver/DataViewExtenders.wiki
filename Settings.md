@@ -13,3 +13,21 @@ Images indicates the two images that are used in [TableLayoutPanel](../wiki/Tabl
 Two setting are for describe HeaderTableLayoutPanel parameters during generation:
 _CaptionStyle_ of CBComponents.HeaderTableLayoutPanel.HighlightCaptionStyle type
 _CaptionLineWidth_ of byte
+
+## Examples of using
+
+    public MainForm()
+    {
+      CBComponents.Settings.SetMainForm(this);
+
+      CBComponents.Settings.Images.SelectRowImage = image1;
+      CBComponents.Settings.Images.ClearFieldImage = image2;
+
+
+      CBComponents.Settings.HeaderTableLayoutPanel.CaptionLineWidth = 2;
+      CBComponents.Settings.HeaderTableLayoutPanel.CaptionStyle =
+          HeaderTableLayoutPanel.HighlightCaptionStyle.NavisionAxaptaStyle;
+      
+      InitializeComponent();
+      ...
+    }
