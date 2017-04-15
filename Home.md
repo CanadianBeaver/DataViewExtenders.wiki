@@ -1,6 +1,6 @@
 These extenders simplify the work with data-bound in WinForms.
 
-## Usage the DataGridView
+##### Usage the DataGridView:
 
     var tbl1 = CreateAndLoadDataTable();
     ...
@@ -11,7 +11,7 @@ These extenders simplify the work with data-bound in WinForms.
     gridView.PrepareStyleForEditingData();
     gridView.AddDataRowStateDrawingInRowHeaders();
 
-## Usage the FlowLayoutPanel
+##### Usage the FlowLayoutPanel:
 
     layoutPanel.GenerateGroups(BindingSource, 
         new GroupDataDescriptor("GroupName#1",
