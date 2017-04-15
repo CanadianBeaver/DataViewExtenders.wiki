@@ -14,7 +14,10 @@ _ToolTipText_ is a text for ToolTip on column header.
 
 DataGridView can show the coloured DataRowState on his row Header
 
-    AddDataRowStateDrawingInRowHeaders(Color chgColor, Color insColor, bool IsGradient)
+    AddDataRowStateDrawingInRowHeaders(
+          Color chgColor, 
+          Color insColor, 
+          bool IsGradient)
 
 where _chgColor_ is a colour for changed rows,  
 _insColor_ is a colour for added rows,  
@@ -28,3 +31,5 @@ For example:
         true);
 
 ![AddDataRowStateDrawingInRowHeaders](https://github.com/CanadianBeaver/DataViewExtenders/blob/master/Media/wiki_img_06.png)
+
+In addition, there are two versions of the AddDataRowStateDrawingInRowHeaders method without parameters which uses default colours.
